@@ -44,7 +44,7 @@
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/leshakamadara/helagovi.lk.git
+git clone https://github.com/MuweenM/helagovi.lk.git
 cd helagovi.lk
 ```
 
